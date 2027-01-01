@@ -185,6 +185,7 @@ export default function PostAdPage() {
     </aside>
   </div>
 </section>
+          </main>
     </div>
   );
 }
